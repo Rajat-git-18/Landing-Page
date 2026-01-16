@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Receptionist - Never Miss a Customer Message Again</title>
+    <meta name="description" content="An AI receptionist that answers questions, captures leads, and handles appointment requests — 24/7.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <img src="images/logo.png" alt="AI Receptionist Logo" class="logo-img">
+                    <span>AI Receptionist</span>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#how-it-works">How It Works</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#demo">Demo</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+                <div class="nav-cta">
+                    <a href="#waitlist" class="btn-primary">Join Waitlist</a>
+                </div>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-headline">Never Miss a Customer Message Again</h1>
+                    <p class="hero-subheadline">An AI receptionist that answers questions, captures leads, and handles appointment requests — 24/7.</p>
+                    <div class="hero-badge">
+                        <span class="badge-text">🚀 Coming Soon - Join Early Access</span>
+                    </div>
+                    <div class="hero-cta">
+                        <a href="#waitlist" class="btn-primary btn-large">Get Early Access</a>
+                        <a href="#demo" class="btn-secondary btn-large">Try Demo</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="demo-widget-container">
+                        <div class="demo-widget" id="demoWidget">
+                        <div class="widget-header">
+                            <div class="widget-avatar">
+                                <img src="images/logo.png" alt="AI Receptionist" class="widget-logo">
+                            </div>
+                            <div class="widget-info">
+                                <div class="widget-name">AI Receptionist</div>
+                                <div class="widget-status">Online</div>
+                            </div>
+                        </div>
+                            <div class="widget-messages" id="widgetMessages">
+                                <div class="message bot-message">
+                                    <div class="message-content">Hello! I'm your AI receptionist. How can I help you today?</div>
+                                </div>
+                            </div>
+                            <div class="widget-input">
+                                <input type="text" id="widgetInput" placeholder="Type your message...">
+                                <button id="widgetSend"><i class="fas fa-paper-plane"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Early Access Badge -->
+    <section class="early-access-badge">
+        <div class="container">
+            <div class="badge-content">
+                <i class="fas fa-rocket"></i>
+                <p>We're currently in development. Join our waitlist to be among the first to access AI Receptionist when it launches!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem Section -->
+    <section class="problem" id="problem">
+        <div class="container">
+            <div class="section-content">
+                <h2 class="section-headline">Most businesses lose customers before they even respond.</h2>
+                <div class="problem-list">
+                    <div class="problem-item">
+                        <i class="fas fa-exclamation-circle"></i>
+                        <p>Missed website inquiries</p>
+                    </div>
+                    <div class="problem-item">
+                        <i class="fas fa-clock"></i>
+                        <p>No replies after business hours</p>
+                    </div>
+                    <div class="problem-item">
+                        <i class="fas fa-redo"></i>
+                        <p>Repetitive questions waste staff time</p>
+                    </div>
+                    <div class="problem-item">
+                        <i class="fas fa-user-slash"></i>
+                        <p>Leads fall through the cracks</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution Section -->
+    <section class="solution" id="solution">
+        <div class="container">
+            <div class="section-content">
+                <h2 class="section-headline">Meet Your AI Receptionist</h2>
+                <p class="section-description">Our AI receptionist greets visitors, answers common questions, collects contact details, and forwards appointment requests — automatically.</p>
+                <p class="section-note">No AI jargon. No models. No tech.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Key Benefits Section -->
+    <section class="benefits" id="benefits">
+        <div class="container">
+            <div class="section-content">
+                <h2 class="section-headline">Why Choose AI Receptionist</h2>
+                <div class="benefits-grid">
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h3 class="benefit-title">24/7 Availability</h3>
+                        <p class="benefit-text">Never miss a visitor. Your AI receptionist is always ready to help.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <h3 class="benefit-title">Instant Responses</h3>
+                        <p class="benefit-text">Answer questions in seconds, not hours. Keep visitors engaged.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-plug"></i>
+                        </div>
+                        <h3 class="benefit-title">Easy Integration</h3>
+                        <p class="benefit-text">One line of code. Copy, paste, done. No technical skills needed.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h3 class="benefit-title">Smart & Customizable</h3>
+                        <p class="benefit-text">Train it with your business info. Customize appearance to match your brand.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <div class="section-content">
+                <h2 class="section-headline">How It Works</h2>
+                <div class="steps-container">
+                    <div class="step">
+                        <div class="step-number">1</div>
+                        <div class="step-icon">
+                            <i class="fas fa-user-plus"></i>
+                        </div>
+                        <h3 class="step-title">Install</h3>
+                        <p class="step-description">Add a small widget to your website</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">2</div>
+                        <div class="step-icon">
+                            <i class="fas fa-comments"></i>
+                        </div>
+                        <h3 class="step-title">Chat</h3>
+                        <p class="step-description">Customers ask questions anytime</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">3</div>
+                        <div class="step-icon">
+                            <i class="fas fa-inbox"></i>
+                        </div>
+                        <h3 class="step-title">Receive</h3>
+                        <p class="step-description">Get organized leads & requests</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Live Demo Section -->
+    <section class="live-demo" id="demo">
+        <div class="container">
+            <div class="section-content">
+                <h2 class="section-headline">Try It Now - See It In Action</h2>
+                <p class="section-description">Type a message below to see how it works</p>
+                <div class="demo-container">
+                    <div class="demo-widget-large" id="demoWidgetLarge">
+                        <div class="widget-header">
+                            <div class="widget-avatar">
+                                <img src="images/logo.png" alt="AI Receptionist" class="widget-logo">
+                            </div>
+                            <div class="widget-info">
+                                <div class="widget-name">AI Receptionist</div>
+                                <div class="widget-status">Online</div>
+                            </div>
+                        </div>
+                        <div class="widget-messages" id="demoMessages">
+                            <div class="message bot-message">
+                                <div class="message-content">Hello! I'm your AI receptionist. How can I help you today?</div>
+                            </div>
+                        </div>
+                        <div class="widget-input">
+                            <input type="text" id="demoInput" placeholder="Type your message...">
+                            <button id="demoSend"><i class="fas fa-paper-plane"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-content">
+                <h2 class="section-headline">Everything You Need</h2>
+                <div class="features-grid">
+                    <div class="feature-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Appointment Scheduling</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Multi-language Support</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Voice & Text Input</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Analytics Dashboard</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Custom Branding & Colors</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>API Access (Enterprise)</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Conversation History</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>White-label Option</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Use Cases Section -->
+    <section class="use-cases" id="use-cases">
+        <div class="container">
+            <div class="section-content">
+                <h2 class="section-headline">Perfect For Your Business</h2>
+                <div class="use-cases-grid">
+                    <div class="use-case-card">
+                        <div class="use-case-icon">
+                            <i class="fas fa-hospital"></i>
+                        </div>
+                        <h3 class="use-case-title">Clinics & Hospitals</h3>
+                        <p class="use-case-description">Schedule appointments, answer FAQs, and handle patient inquiries 24/7.</p>
+                    </div>
+                    <div class="use-case-card">
+                        <div class="use-case-icon">
+                            <i class="fas fa-gavel"></i>
+                        </div>
+                        <h3 class="use-case-title">Law Firms</h3>
+                        <p class="use-case-description">Qualify leads, schedule consultations, and provide initial legal information.</p>
+                    </div>
+                    <div class="use-case-card">
+                        <div class="use-case-icon">
+                            <i class="fas fa-home"></i>
+                        </div>
+                        <h3 class="use-case-title">Real Estate</h3>
+                        <p class="use-case-description">Answer property questions, schedule viewings, and capture buyer information.</p>
+                    </div>
+                    <div class="use-case-card">
+                        <div class="use-case-icon">
+                            <i class="fas fa-tools"></i>
+                        </div>
+                        <h3 class="use-case-title">Service Businesses</h3>
+                        <p class="use-case-description">Handle booking requests, quote inquiries, and customer support.</p>
+                    </div>
+                    <div class="use-case-card">
+                        <div class="use-case-icon">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                        <h3 class="use-case-title">Consultants</h3>
+                        <p class="use-case-description">Qualify prospects, schedule discovery calls, and provide initial information.</p>
+                    </div>
+                    <div class="use-case-card">
+                        <div class="use-case-icon">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <h3 class="use-case-title">Small Companies</h3>
+                        <p class="use-case-description">Reduce front-desk workload and ensure every inquiry gets a response.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <div class="section-content">
+                <h2 class="section-headline">Simple, Transparent Pricing</h2>
+                <p class="section-description">Pricing coming soon. Join our waitlist to get early access and special launch pricing!</p>
+                <div class="pricing-coming-soon">
+                    <div class="coming-soon-card">
+                        <i class="fas fa-clock"></i>
+                        <h3>Pricing Details Coming Soon</h3>
+                        <p>We're finalizing our pricing plans to offer the best value. Early access members will receive special launch pricing and priority support.</p>
+                        <a href="#waitlist" class="btn-primary btn-large">Join Waitlist for Early Access</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <div class="section-content">
+                <h2 class="section-headline">Frequently Asked Questions</h2>
+                <div class="faq-list">
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>How long does setup take?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Less than 5 minutes. Sign up, customize, copy the code, and paste it on your website.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>Do I need technical skills?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>No! Just copy and paste one line of code. No coding knowledge required.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>Can I customize the chatbot?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Yes! Change colors, position, and train it with your business information.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>What happens if I exceed my message limit?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>You'll be notified and can upgrade your plan or wait until next month.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>Can I use my own OpenAI API key?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Yes, Enterprise plans support bringing your own API key.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>When will AI Receptionist launch?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>We're currently in active development. Join our waitlist to be notified when we launch and get early access!</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>How do I get early access?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Simply join our waitlist using the form above. Early access members will get priority access and special launch pricing.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Waitlist Section -->
+    <section class="waitlist" id="waitlist">
+        <div class="container">
+            <div class="section-content">
+                <h2 class="cta-headline">Join the Waitlist</h2>
+                <p class="cta-subheadline">Be among the first to access AI Receptionist when it launches</p>
+                <form class="waitlist-form" id="waitlistForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="waitlistName">Full Name *</label>
+                            <input type="text" id="waitlistName" name="name" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="waitlistEmail">Email Address *</label>
+                            <input type="email" id="waitlistEmail" name="email" placeholder="john@example.com" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="waitlistBusiness">Business Name *</label>
+                            <input type="text" id="waitlistBusiness" name="business" placeholder="Acme Corporation" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="waitlistType">Business Type *</label>
+                            <select id="waitlistType" name="businessType" required>
+                                <option value="">Select your business type</option>
+                                <option value="medical">Medical Practice / Healthcare</option>
+                                <option value="legal">Law Firm / Legal Services</option>
+                                <option value="real-estate">Real Estate</option>
+                                <option value="ecommerce">E-commerce / Retail</option>
+                                <option value="service">Service Business</option>
+                                <option value="consulting">Consulting</option>
+                                <option value="agency">Agency / Marketing</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="waitlistPhone">Phone Number</label>
+                            <input type="tel" id="waitlistPhone" name="phone" placeholder="+1 (555) 123-4567">
+                        </div>
+                        <div class="form-group">
+                            <label for="waitlistWebsite">Website (Optional)</label>
+                            <input type="url" id="waitlistWebsite" name="website" placeholder="https://yourwebsite.com">
+                        </div>
+                    </div>
+                    <div class="form-group full-width">
+                        <label for="waitlistMessage">Tell us about your business needs (Optional)</label>
+                        <textarea id="waitlistMessage" name="message" rows="3" placeholder="What challenges are you hoping AI Receptionist will solve for your business?"></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary btn-large btn-submit">
+                        <span class="btn-text">Join Waitlist</span>
+                        <span class="btn-loading" style="display: none;">
+                            <i class="fas fa-spinner fa-spin"></i> Submitting...
+                        </span>
+                    </button>
+                    <p class="form-note">We'll notify you when we launch. No spam, unsubscribe anytime.</p>
+                </form>
+                <div class="trust-indicators">
+                    <span><i class="fas fa-check"></i> Early access priority</span>
+                    <span><i class="fas fa-check"></i> Special launch pricing</span>
+                    <span><i class="fas fa-check"></i> No spam, ever</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h4>Product</h4>
+                    <ul>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                        <li><a href="#how-it-works">How It Works</a></li>
+                        <li><a href="#demo">Demo</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                        <li><a href="#careers">Careers</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#docs">Documentation</a></li>
+                        <li><a href="#api">API Reference</a></li>
+                        <li><a href="#support">Support</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#privacy">Privacy Policy</a></li>
+                        <li><a href="#terms">Terms of Service</a></li>
+                        <li><a href="#cookies">Cookie Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-social">
+                    <a href="#twitter" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#linkedin" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="#facebook" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                    <a href="#github" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                </div>
+                <p class="footer-copyright">© 2024 AI Receptionist. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Files -->
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/demo-widget.js"></script>
+    <script src="js/waitlist.js"></script>
+</body>
+</html>
