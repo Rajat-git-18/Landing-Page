@@ -202,8 +202,16 @@ body {
 .hero-subheadline {
     font-size: 22px;
     color: var(--text-light);
-    margin-bottom: 40px;
+    margin-bottom: 24px;
     line-height: 1.6;
+}
+
+.hero-trust-line {
+    font-size: 16px;
+    color: var(--text-light);
+    margin-top: 24px;
+    font-weight: 500;
+    font-style: italic;
 }
 
 .hero-cta {
@@ -480,33 +488,195 @@ body {
     background: linear-gradient(180deg, #ffffff 0%, #f9fafb 100%);
 }
 
+.features-categories {
+    margin-top: 60px;
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+}
+
+.feature-category {
+    text-align: left;
+}
+
+.category-title {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 24px;
+    color: var(--text-dark);
+    text-align: center;
+}
+
 .features-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 24px;
-    margin-top: 60px;
     text-align: left;
 }
 
 .feature-item {
     display: flex;
-    align-items: center;
+    align-items: flex-start;
     gap: 16px;
-    padding: 20px;
+    padding: 24px;
     background: white;
     border-radius: 12px;
     border: 1px solid var(--border);
+    transition: all var(--transition);
+}
+
+.feature-item:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    border-color: var(--primary-color);
 }
 
 .feature-item i {
     color: var(--secondary-color);
     font-size: 20px;
+    margin-top: 2px;
+    flex-shrink: 0;
 }
 
-.feature-item span {
+.feature-content {
+    flex: 1;
+}
+
+.feature-name {
+    display: block;
     font-size: 18px;
     color: var(--text-dark);
-    font-weight: 500;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.feature-benefit {
+    font-size: 14px;
+    color: var(--text-light);
+    line-height: 1.5;
+    margin: 0;
+}
+
+/* ============================================
+   Why Section (Comparison)
+   ============================================ */
+
+.why-section {
+    padding: var(--section-padding) 0;
+    background: var(--background);
+}
+
+.comparison-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px;
+    margin-top: 60px;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.comparison-column {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    border: 2px solid var(--border);
+}
+
+.comparison-header {
+    padding: 24px;
+    text-align: center;
+    font-weight: 700;
+}
+
+.comparison-header.bad {
+    background: linear-gradient(135deg, #fee2e2, #fecaca);
+    color: #dc2626;
+}
+
+.comparison-header.good {
+    background: linear-gradient(135deg, #d1fae5, #a7f3d0);
+    color: #059669;
+}
+
+.comparison-header i {
+    font-size: 32px;
+    margin-bottom: 12px;
+    display: block;
+}
+
+.comparison-header h3 {
+    font-size: 20px;
+    margin: 0;
+}
+
+.comparison-list {
+    list-style: none;
+    padding: 24px;
+    margin: 0;
+}
+
+.comparison-list li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 0;
+    font-size: 16px;
+    color: var(--text-dark);
+}
+
+.comparison-list i {
+    font-size: 18px;
+    flex-shrink: 0;
+}
+
+.comparison-list .fa-check {
+    color: var(--secondary-color);
+}
+
+.comparison-list .fa-times {
+    color: #ef4444;
+}
+
+/* ============================================
+   Demo Video Container
+   ============================================ */
+
+.demo-video-container {
+    position: relative;
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+}
+
+.demo-video,
+.demo-gif {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 16px;
+}
+
+.demo-note {
+    margin-top: 16px;
+    padding: 12px 16px;
+    background: var(--border-light);
+    border-radius: 8px;
+    font-size: 13px;
+    color: var(--text-light);
+    text-align: left;
+    border-left: 3px solid var(--primary-color);
+}
+
+.demo-note code {
+    background: rgba(37, 99, 235, 0.1);
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 12px;
+    color: var(--primary-color);
 }
 
 /* ============================================
@@ -877,8 +1047,15 @@ body {
 
 .cta-subheadline {
     font-size: 20px;
-    margin-bottom: 40px;
+    margin-bottom: 16px;
     opacity: 0.9;
+}
+
+.form-intro {
+    font-size: 18px;
+    margin-bottom: 32px;
+    opacity: 0.9;
+    font-weight: 500;
 }
 
 .waitlist-form {
@@ -1002,7 +1179,7 @@ body {
 
 .footer-content {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: 48px;
     margin-bottom: 48px;
 }

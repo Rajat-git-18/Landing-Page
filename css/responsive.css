@@ -182,6 +182,23 @@
         grid-template-columns: 1fr;
     }
     
+    /* Comparison Grid */
+    .comparison-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+    
+    /* Features Categories */
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    /* Footer */
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+    
     /* Pricing */
     .pricing-grid {
         grid-template-columns: 1fr;
